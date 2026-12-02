@@ -1,10 +1,15 @@
-<div align="center">
+﻿<div align="center">
 
 # ManMadhan Progress
 
 ### Bring tasks, goals, progress, and team execution into one coherent workspace.
 
 **A ManMadhan Production project**
+
+![License](https://img.shields.io/badge/License-Proprietary%20%E2%80%94%20All%20Rights%20Reserved-red?style=flat-square)
+![Visibility](https://img.shields.io/badge/Visibility-Private%20Project-black?style=flat-square)
+![Owner](https://img.shields.io/badge/Owner-MK--1603-blue?style=flat-square)
+![Ecosystem](https://img.shields.io/badge/Ecosystem-ManMadhan%20Production-blueviolet?style=flat-square)
 
 [Overview](#overview) · [Objectives](#objectives) · [Capabilities](#planned-capabilities) · [Roadmap](#roadmap) · [Engineering](#engineering-principles)
 
@@ -112,6 +117,11 @@ The structure below is a suggested direction, not a description of files that al
 ```text
 manmadhan-progress/
 ├── README.md
+├── LICENSE                   # Proprietary — All Rights Reserved (No Cloning)
+├── SECURITY.md               # Security & private reporting policy
+├── .gitignore                # Secret and build artifact exclusions
+├── .github/
+│   └── CODEOWNERS            # Enforces @MK-1603 ownership
 ├── docs/
 │   ├── PRD.md
 │   ├── SRS.md
@@ -157,9 +167,11 @@ A release should not be marked production-ready until the applicable criteria ar
 
 ## Security
 
-Please do not report security vulnerabilities in public issues. A dedicated `SECURITY.md` and private reporting route will be added before external contributions or production use are invited.
+This is a **private, proprietary repository** owned by **ManMadhan Production (@MK-1603)**.
 
-Until then, avoid publishing sensitive implementation details, credentials, personal data, or internal operational information.
+- **Security Policy:** See [SECURITY.md](./SECURITY.md) for full details on access restrictions, vulnerability reporting, and credential hygiene.
+- **Private Reporting:** Do **not** report security vulnerabilities in public issues. Report any concern privately to @MK-1603.
+- **No Secrets in Git:** Never commit API keys, tokens, .env files, or production credentials.
 
 ## Contributing & Project Governance
 
@@ -167,6 +179,15 @@ This project is part of ManMadhan Production and is currently owner-led. Contrib
 
 Changes should be small, reviewable, tested, and accompanied by relevant documentation updates.
 
+## Ownership & License
+
+**Copyright © 2026 ManMadhan Production (@MK-1603). All Rights Reserved.**
+
+This is a **private, proprietary project** owned and maintained exclusively by **ManMadhan Production (@MK-1603)**.
+
+- **No Cloning or Forking:** Unauthorized cloning, forking, mirroring, or downloading of this repository is strictly prohibited.
+- **No Unauthorized Use:** You may not use, copy, modify, distribute, or create derivative works from any part of this repository without explicit prior written permission from @MK-1603.
+- **Full Terms:** See [LICENSE](./LICENSE).
 ## Project Information
 
 | Field | Value |
@@ -179,7 +200,9 @@ Changes should be small, reviewable, tested, and accompanied by relevant documen
 | Project start date | To be recorded when work formally begins |
 | Target release | To be announced |
 | Current version | Pre-release / Not yet assigned |
+| Owner | @MK-1603 (ManMadhan Production) |
 | Maintainer | ManMadhan Production |
+| License | Proprietary — All Rights Reserved (No Cloning) |
 
 ## Related Projects
 
